@@ -1,0 +1,17 @@
+.order-edit-panel {
+    background: var(--bg-elevated);
+    border-top: 1px solid var(--border);
+    padding: var(--space-lg);
+}
+
+.order-edit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-md);
+}
+
+@media (max-width: 900px) {
+    .order-edit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
